@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head>
+<title>asoum animal</title>
+<meta charset="UTF-8">
+</head>
+<tr>backgroun color blue</tr>
+<table>
+<tr>background-color powder blue</tr>
+<p>The Bengal tiger is a population of the Panthera tigris tigris subspecies<b><i><br> and the nominate tiger subspecies<br> It ranks among the largest wild cats alive today<br>It is estimated to have been present in the Indian subcontinent since the Late Pleistocene for about 12,000 to 16,500 years<br>
+<br>
+</tr>
+<img scr="C:\Users\dell\Downloads.jpg"width=300,height=100>
+</body>
+</html>
